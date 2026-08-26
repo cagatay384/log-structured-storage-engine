@@ -2,7 +2,7 @@
 
 Sıfırdan C ile yazılmış, append-only bir dosya formatı kullanan basit bir key-value storage engine. Bitcask, LevelDB, RocksDB gibi production sistemlerin temelindeki fikri (append-only log, in-memory index, tombstone ile silme, compaction) küçük ölçekte elle uygulamak için yazıldı.
 
-Bu proje, "Log-Structured Storage Engine Nedir? Bir Veritabanının Perde Arkasında Neler Oluyor?" başlıklı Medium yazısının pratik karşılığıdır.
+Bu proje, ["Log-Structured Storage Engine Nedir? Bir Veritabanının Perde Arkasında Neler Oluyor?"](https://medium.com/huawei-student-developers-turkiye/log-structured-storage-engine-nedir-bir-veritabanının-perde-arkasında-neler-oluyor-85e7878e85a3) başlıklı Medium yazısının pratik karşılığıdır.
 
 ## Fikir
 
